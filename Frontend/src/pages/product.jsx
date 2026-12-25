@@ -11,7 +11,7 @@ function Product() {
     const [images, setImages] = useState([]);
 
     useEffect(() => {
-        fetch(`http://localhost:3000/api/product?id=${id}`)
+        fetch(`https://dummyjson.com/products/${id}`)
             .then((response) => response.json())
             .then((data) => {
                 setData(data)

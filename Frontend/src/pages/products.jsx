@@ -6,11 +6,10 @@ import { useState, useEffect } from 'react';
 function Products() {
     const [items, setItems] = useState([]);
     useEffect(() => {
-        // fetch("http://localhost:3000/api/products")
         fetch("https://dummyjson.com/products")
             .then((res) => res.json())
             .then((json) => {
-                setItems(json);
+                setItems(json.products);
             });
     }, []);
     return (
