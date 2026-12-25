@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/user/Desktop/React Projects/Backend-Dashboard",
+  "configFile": null,
+  "mode": "development",
+  "pid": 33188,
+  "startTime": "win32:639338108080848217",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
