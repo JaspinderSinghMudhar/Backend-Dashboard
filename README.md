@@ -1,16 +1,95 @@
-# React + Vite
+# Doom Store Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dark-themed admin dashboard for a small online store, built with React. It features a sidebar for navigation, a searchable header and a responsive product grid showing prices and discounts at a glance.
 
-Currently, two official plugins are available:
+![Doom Store Dashboard](https://raw.githubusercontent.com/JaspinderSinghMudhar/Backend-Dashboard/refs/heads/main/public/Store.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Sidebar navigation with Dashboard, Products and Sales sections
+- Breadcrumb trail in the header so you always know where you are
+- Search bar for finding products quickly
+- Responsive product grid with image, name, price and discount badge
+- View button on every product card for opening its details
+- Dark green theme with high-contrast text and bright accent colours
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+| Area | Technology |
+| :-- | :-- |
+| Frontend | React, JavaScript |
+| Styling | CSS |
+| Tooling | Node.js, npm, Git |
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) 18 or later
+- npm (comes with Node.js)
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/JaspinderSinghMudhar/Backend-Dashboard.git
+
+# Move into the project folder
+cd Backend-Dashboard
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+Then open the local address shown in your terminal (usually `http://localhost:5173`).
+
+---
+
+## Project Structure
+
+```text
+Backend-Dashboard/
+├── public/          Static assets
+├── src/
+│   ├── components/  Reusable UI components (sidebar, header, product card)
+│   ├── pages/       Dashboard, Products and Sales views
+│   ├── App.jsx      App layout and routes
+│   └── main.jsx     Entry point
+├── package.json
+└── README.md
+```
+
+---
+
+## Roadmap
+
+- [ ] Complete the Dashboard overview page
+- [ ] Build the Sales page with charts
+- [ ] Product detail page behind the View button
+- [ ] Working search and filters
+- [ ] Connect to a backend API
+
+---
+
+## Contributing
+
+Suggestions and pull requests are welcome. Fork the repo, create a feature branch and open a pull request.
+
+---
+
+## Author
+
+**Jaspinder Singh**
+
+- GitHub: [@JaspinderSinghMudhar](https://github.com/JaspinderSinghMudhar)
+- LinkedIn: [jaspinder-singh](https://www.linkedin.com/in/jaspinder-singh-5802a1262/)
+- Portfolio: [jaspinder-singh.com](https://jaspinder-singh.com)
