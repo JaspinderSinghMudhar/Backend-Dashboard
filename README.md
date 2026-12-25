@@ -2,7 +2,7 @@
 
 A dark-themed admin dashboard for a small online store, built with React. It features a sidebar for navigation, a searchable header and a responsive product grid showing prices and discounts at a glance.
 
-**Live Demo:** mern.jaspinder-singh.com
+**Live Demo:** https://mern.jaspinder-singh.com
 ![Doom Store Dashboard](https://raw.githubusercontent.com/JaspinderSinghMudhar/Backend-Dashboard/refs/heads/main/public/Store.png)
 
 ---
