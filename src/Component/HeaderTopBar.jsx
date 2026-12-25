@@ -27,15 +27,15 @@ function HeaderTopBar() {
     return (
         <>
             <div className="top-bar flex items-center justify-between gap-2 p-4">
-                <div className="breadcrumbs">
+                <div className="breadcrumbs min-w-0 overflow-hidden text-ellipsis whitespace-nowrap">
                     {breadcrumbs.map(({ match, breadcrumb }, index) => (
                         index === 0 ? <span key={match.pathname}> <Link to={"/"+match.pathname}>Dashboard</Link> / </span> :
                             <span key={match.pathname}><Link to={match.pathname}>{breadcrumb} / </Link></span>
                     ))}
                 </div>
-                <form className="search w-[25%] pr-4" onSubmit={handleSubmit}>
+                <form className="search w-1/2 min-w-0 shrink-0 pr-0 sm:w-[25%] sm:pr-4" onSubmit={handleSubmit}>
                     <input value={form_value} onChange={(e) => setFormValue(e.target.value)}
-                        type="text" placeholder="Search..." className="basic-input" />
+                        type="text" placeholder="Search..." className="basic-input box-border !m-0 !w-full" />
                 </form>
             </div>
 
