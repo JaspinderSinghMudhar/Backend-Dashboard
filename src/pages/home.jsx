@@ -1,10 +1,10 @@
 import Overview from '../Component/overview';
-import { useState, useEffect } from 'react';
-
-
+import usePageMetadata from '../hooks/usePageMetadata';
 
 
 function Home() {
+    usePageMetadata('Dashboard', 'View store performance, sales, and top products at a glance.');
+
     // const [items, setItems] = useState([]);
     // useEffect(() => {
     //     fetch("http://localhost:3000/api/products")

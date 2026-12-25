@@ -1,12 +1,17 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import AccordionGallery from '../Component/AccordionGallery.jsx'
+import AccordionGallery from '../Component/AccordionGallery.jsx';
+import usePageMetadata from '../hooks/usePageMetadata';
 
 function Product() {
     const { id } = useParams();
     const [data, setData] = useState(null);
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState('');
+    usePageMetadata(
+        error ? 'Product unavailable' : data?.title || 'Product',
+        data?.description || 'View product pricing, availability, and specifications in the Doom Store catalog.'
+    );
 
     useEffect(() => {
         const controller = new AbortController();

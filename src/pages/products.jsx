@@ -1,9 +1,11 @@
 import Overview from '../Component/overview';
 import { useState, useEffect } from 'react';
+import usePageMetadata from '../hooks/usePageMetadata';
 
 
 
 function Products() {
+    usePageMetadata('Products', 'Browse the Doom Store product catalog and view product details.');
     const [items, setItems] = useState([]);
     useEffect(() => {
         fetch("https://dummyjson.com/products")
