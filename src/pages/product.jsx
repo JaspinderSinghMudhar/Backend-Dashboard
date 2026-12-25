@@ -30,15 +30,21 @@ function Product() {
 
 
     return (
-        <div className="Content-box p-4">
-            <div className="images-info">
-                <div className="images">
+        <div className="Content-box p-4 sm:p-6">
+            <div className="images-info grid grid-cols-1 items-start gap-6 lg:grid-cols-2">
+                <div className="images min-w-0">
                     {images.length > 0 && (
-  <AccordionGallery items={images} defaultIndex={0} />
-)}
+                        <AccordionGallery
+                            items={images}
+                            defaultIndex={0}
+                            className="max-[520px]:!h-[320px]"
+                        />
+                    )}
                 </div>
-                <div className="info">
-                    <h1 className='text-5xl! mt-7'>{data.title}</h1>
+                <div className="info min-w-0">
+                    <h1 className="mt-2 text-3xl! break-words sm:mt-7 sm:text-4xl! lg:text-5xl!">
+                        {data.title}
+                    </h1>
                 </div>
             </div>
         </div>

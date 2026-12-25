@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import './App.css'
 import Home from './pages/home'
 import Products from './pages/products'
@@ -11,19 +10,15 @@ import DashboardLayout from './layouts/DashboardLayout'
 
 function App() {
   return (
-    <>
-      <router>
-        <Routes>
-          <Route element={<DashboardLayout />}>
-            <Route index path="/" element={<Home />} />
-            <Route path="/products" element={<Products />} />
-            <Route path="/sales" element={<Sales />} />
-            <Route path="/*" element={<NotFound />} />
-            <Route path="/products/:id" element={<Product />} />
-          </ Route>
-        </Routes>
-      </router>
-    </>
+    <Routes>
+      <Route element={<DashboardLayout />}>
+        <Route index path="/" element={<Home />} />
+        <Route path="/products" element={<Products />} />
+        <Route path="/sales" element={<Sales />} />
+        <Route path="/products/:id" element={<Product />} />
+        <Route path="/*" element={<NotFound />} />
+      </Route>
+    </Routes>
   )
 }
 
